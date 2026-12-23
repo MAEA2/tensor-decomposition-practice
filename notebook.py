@@ -313,7 +313,7 @@ def ch2_unfolding_definition(mo):
     ---
     ## 2. テンソルの展開と $n$-mode 積の定義
 
-        ### 2.1 モード-$n$ 展開（Matricization / Mode-$n$ Unfolding）
+    ### 2.1 モード-$n$ 展開（Matricization / Mode-$n$ Unfolding）
 
     ### 数学的定義
     $N$階テンソル $\mathcal{X} \in \mathbb{R}^{I_1 \times I_2 \times \dots \times I_N}$ の**モード-$n$ 展開（mode-$n$ unfolding / matricization）**とは、テンソルの要素を並べ替えて次のサイズの2次元行列に変換する操作であり、$\mathbf{X}_{(n)}$ と表記します：
