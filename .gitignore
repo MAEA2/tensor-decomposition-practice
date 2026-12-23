@@ -1,0 +1,12 @@
+# Local-only private analysis & raw datasets
+discord_tensor_analysis.py
+data/
+dist_offline/
+dist_offline.zip
+notebook.wasm.html
+tensor_precomputed.html
+__marimo__/
+__pycache__/
+*.sqlite
+*.db
+*.zip
